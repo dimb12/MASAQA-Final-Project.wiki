@@ -9,6 +9,9 @@ E2E Test case (create new subscription)
 Select which test cases can become automatized
 made up a test plan in TestGear.io
 made bug reports in Jira
+
+
+
 The list of priority functions and components that are involved in the work:
 1. Authorization
 2. Settings
